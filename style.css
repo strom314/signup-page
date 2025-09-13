@@ -31,31 +31,84 @@ body {
   margin-top: 20vh;
 
   background-color: rgba(0, 0, 0, 0.2);
-  width: 100%rem;
   align-self: stretch;
 }
 .logo {
   width: auto;
-  max-height: 50px;
+  max-height: 10vh;
 }
 h1 {
   font-family: custom;
   font-weight: normal;
-  font-size: 2rem;
+  font-size: 5vh;
   margin: 10px;
 }
 
 .right-side {
   flex: 2 1;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+
+  /* display: flex;
+  flex-direction: column;
+  justify-content: center; */
+}
+.right-header {
+  margin-bottom: 60px;
+  margin-right: 20vw;
+  margin-top: 15vh;
 }
 
 .form-border {
-  border: 0.1px solid black;
+  border: 0.1px solid rgb(226, 226, 226);
+  box-shadow: 5px 10px 13px -6px rgba(0, 0, 0, 0.4);
+}
+.form-row {
+  display: flex;
+
+  margin: 20px;
 }
 .form-row div {
   display: flex;
   flex-direction: column;
+
+  margin-right: 60px;
 }
-.form-row {
-  display: flex;
+h3 {
+  font-size: 1.4rem;
+}
+label {
+  font-size: 0.8rem;
+}
+input {
+  border: solid rgb(190, 190, 190) 2px;
+  border-radius: 6px;
+  padding: 3px 10px;
+
+  font-size: 1.1rem;
+}
+input:focus {
+  box-shadow: 2px 6px 13px -6px rgba(0, 0, 0, 0.8);
+}
+input:invalid {
+  border: red solid 2px;
+  /* background-color: red; */
+}
+button {
+  margin: 20px;
+  border: none;
+  background-color: #4d6153;
+  color: white;
+  border-radius: 6px;
+  padding: 10px 40px;
+  font-weight: bold;
+  font-size: 1rem;
+  box-shadow: 2px 4px 13px -6px rgba(0, 0, 0, 0.4);
+}
+
+.right-side p {
+  margin-top: 0;
+}
+
+.right-margin {
+  margin-left: 30px;
 }

@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  padding: 0;
+
+  display: flex;
+}
+@font-face {
+  font-family: "custom";
+  src: url(./fonts/BrainWants-ODYe.ttf);
+}
+
+.left-side {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+
+  min-height: 100vh;
+
+  background-image: url(./img/nature.jpg);
+  background-size: cover;
+
+  color: white;
+}
+.heading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 20vh;
+
+  background-color: rgba(0, 0, 0, 0.2);
+  width: 100%rem;
+  align-self: stretch;
+}
+.logo {
+  width: auto;
+  max-height: 50px;
+}
+h1 {
+  font-family: custom;
+  font-weight: normal;
+  font-size: 2rem;
+  margin: 10px;
+}
+
+.right-side {
+  flex: 2 1;
+}
+
+.form-border {
+  border: 0.1px solid black;
+}
+.form-row div {
+  display: flex;
+  flex-direction: column;
+}
+.form-row {
+  display: flex;
+}
